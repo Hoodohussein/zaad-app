@@ -1,0 +1,5 @@
+body { font-family: Arial; background: #eef2f7; text-align: center; padding: 20px; }
+h1 { color: #0a7d3b; }
+button { padding: 12px; margin: 6px; font-size: 16px; border: 0;
+         border-radius: 8px; background: #0a7d3b; color: white; cursor: pointer; }
+input { padding: 10px; margin: 6px; font-size: 16px; }

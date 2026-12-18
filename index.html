@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Zaad Service</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Zaad Service</h1>
+
+  <div id="menu">
+    <button onclick="show('balance')">1. Check Balance</button>
+    <button onclick="show('send')">2. Send Money</button>
+    <button onclick="show('other')">3. Other Options</button>
+  </div>
+
+  <div id="balance" style="display:none">
+    <p id="bal"></p>
+    <button onclick="show('menu')">Dib u noqo</button>
+  </div>
+
+  <div id="send" style="display:none">
+    <input id="phone" placeholder="Lambarka">
+    <input id="amount" type="number" placeholder="Qaddarka">
+    <button onclick="sendMoney()">Dir</button>
+    <button onclick="show('menu')">Dib u noqo</button>
+  </div>
+
+  <div id="other" style="display:none">
+    <ul id="history"></ul>
+    <button onclick="show('menu')">Dib u noqo</button>
+  </div>
+
+  <p id="msg"></p>
+
+  <script src="script.js"></script>
+</body>
+</html>
